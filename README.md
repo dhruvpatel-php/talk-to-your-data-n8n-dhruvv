@@ -7,6 +7,11 @@ A no-code / low-code AI agent built on **n8n** that lets you ask questions about
 
 
 
+<img width="697" height="887" alt="image" src="https://github.com/user-attachments/assets/3f86d9c5-f883-49b8-9b6a-4e950afb62e4" />
+
+
+
+
 ## Features
 
 - Natural-language Q&A over Google Sheets data

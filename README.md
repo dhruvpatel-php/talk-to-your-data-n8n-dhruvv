@@ -2,6 +2,10 @@
 
 A no-code / low-code AI agent built on **n8n** that lets you ask questions about a Google Sheet in plain English and get answers instantly. Instead of writing formulas or pivot tables, you just chat: *"What is the total spend for Paid Search?"*
 
+
+<img width="620" height="596" alt="image" src="https://github.com/user-attachments/assets/3ba8d29f-113b-4053-a1ab-fad72f00caef" />
+
+
 ## Features
 
 - Natural-language Q&A over Google Sheets data
